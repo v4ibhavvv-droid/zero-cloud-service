@@ -3,28 +3,28 @@
 #  Har sync pe scripts/check-upstream.sh ise regenerate karta hai.
 #  Matlab: ye stack upstream repos ke in commits/tags tak track karta hai.
 # ═══════════════════════════════════════════════════════════════
-last_synced: "2026-11-30T14:07:03Z"
+last_synced: "2026-12-01T21:42:34Z"
 repos:
   "floci-io/floci":
     branch: "main"
-    sha: "cd7017c6a58ebf6978634edc898c21d032d14579"
+    sha: "62546d46977f94b77daced570cb7e68a235df5e0"
     release: "2.6.0"
   "floci-io/floci-az":
     branch: "main"
-    sha: "b140b4c9e400f15cafe09fcc24c2e4376078d1bf"
-    release: "0.17.0"
+    sha: "178f7bad31972c9ba6fdd86450d57c1399caf84f"
+    release: "0.18.0"
   "floci-io/floci-gcp":
     branch: "main"
-    sha: "6d347d382f95d4ba54a31166eaea2fc91b02d9ec"
-    release: "0.13.0"
+    sha: "b647df72947ed06105c01b4cb233bfc46ade4758"
+    release: "0.14.0"
   "floci-io/floci-ui":
     branch: "main"
-    sha: "6be18559c3eaba42765a6088152bffad33baba01"
+    sha: "6f49e88fb46fdcf865cfdde70baf013913d359df"
     release: "0.9.0"
   "aws/aws-emulator":
     branch: "main"
-    sha: "8f8590f34d78e34195338d41400922a89053a874"
-    release: "v1.0.918"
+    sha: "21878ac8963129bd383fa6d9fcaa6e9ae73044bc"
+    release: "v1.0.987"
   "Azure/Azurite":
     branch: "main"
     sha: "f049fde4517aa76917266dc637ff525f8990210b"
