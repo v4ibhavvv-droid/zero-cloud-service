@@ -3,23 +3,23 @@
 #  Har sync pe scripts/check-upstream.sh ise regenerate karta hai.
 #  Matlab: ye stack upstream repos ke in commits/tags tak track karta hai.
 # ═══════════════════════════════════════════════════════════════
-last_synced: "2026-12-05T12:21:27Z"
+last_synced: "2026-12-06T12:18:52Z"
 repos:
   "floci-io/floci":
     branch: "main"
-    sha: "6190f6d15435663e9a8e939d73909ebf2600786d"
+    sha: "1c19eefad58b6a5696e419212fa49e5468f16e10"
     release: "2.6.0"
   "floci-io/floci-az":
     branch: "main"
-    sha: "79a46894eeb0e2c35314709f123b536a710b5773"
+    sha: "edc2670dbbc781c9e9175b9750dea65fd810a017"
     release: "0.18.0"
   "floci-io/floci-gcp":
     branch: "main"
-    sha: "f29864a871772ac1f426f575cd2217797d08e0a0"
+    sha: "549667074cb3c71b9f3843aa6a2f4d70d1f7cdfd"
     release: "0.14.0"
   "floci-io/floci-ui":
     branch: "main"
-    sha: "50a7a3b15a1482547d98e902dfce88e5dc5e4442"
+    sha: "64e03d98ca91e95f9962a404c9fe9f335a97c661"
     release: "0.10.0"
   "aws/aws-emulator":
     branch: "main"
