@@ -3,19 +3,19 @@
 #  Har sync pe scripts/check-upstream.sh ise regenerate karta hai.
 #  Matlab: ye stack upstream repos ke in commits/tags tak track karta hai.
 # ═══════════════════════════════════════════════════════════════
-last_synced: "2026-12-07T13:56:20Z"
+last_synced: "2026-12-08T14:43:44Z"
 repos:
   "floci-io/floci":
     branch: "main"
-    sha: "8bf2a2e39221059c636289950c10179642911081"
+    sha: "8a742064ea724d275efe5e92b5327208a21b906f"
     release: "2.6.0"
   "floci-io/floci-az":
     branch: "main"
-    sha: "94aaccc84f301b323e1e921bf17d625e118b538b"
+    sha: "a5852ecd4060376a6572239ca3bce4c6f7ca0b8f"
     release: "0.18.0"
   "floci-io/floci-gcp":
     branch: "main"
-    sha: "b45ea8f567fdcc8e26cbcc66b6f3c1361fa1a2ec"
+    sha: "67764f7c1412c4b2b4b6a3f904d8b662429aa007"
     release: "0.14.0"
   "floci-io/floci-ui":
     branch: "main"
@@ -35,7 +35,7 @@ repos:
     release: "v1.56.1"
   "drehelis/gcp-emulator-ui":
     branch: "main"
-    sha: "fe17c1bca4b403082355d249d8788ba3f8810a92"
+    sha: "4cad98f8ba241685944d581ab9ece74cb2c3a7d0"
     release: "v0.0.24"
   "omab/cloudbox":
     branch: "main"
